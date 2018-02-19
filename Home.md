@@ -35,15 +35,18 @@ and positioned on the right side of the screen.
 
 ![_images/screen_mocks/Main_Screen_with_CustomerForm.png](_images/screen_mocks/Main_Screen_with_CustomerForm.png)
 
-After the one of the buttons, the **CustomerForm** should be invisible.
+After one of the buttons was clicked, the **CustomerForm** should be invisible.
 
 * save
 * delete
 * cancel
 
-Additionally the **CustomerForm** should be invisbile again, 
+Additionally the **CustomerForm** should be invisible again, 
 after the data item in the table was de-selected.
 
+Here you can see the demo app, built with V8, in action.
+
+![_images/v08/Running_DemoApp.gif](_images/v08/Running_DemoApp.gif)
 
 
 ## Requirements for this workshop
