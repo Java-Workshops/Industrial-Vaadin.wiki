@@ -1,1 +1,2 @@
-001: [Additional Documentation](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/Additional-Documentation)
+[Additional Documentation](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/Additional-Documentation)
+[Special technical Infos](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/Special-Infos)
