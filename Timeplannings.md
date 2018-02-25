@@ -1,7 +1,7 @@
 # Timeplannings
 This workshop is planned for a full day based on 8h.
-Beginning: 0900
-End: 1700
+
+Beginning: **0900** - End: **1700**
 
 * 0700 - 0830 : prepare the place
 * 0830 - 0900 : pre - party
