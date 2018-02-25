@@ -49,5 +49,4 @@ Here you can see the demo app, built with V8, in action.
 ![_images/v08/Running_DemoApp.gif](_images/v08/Running_DemoApp.gif)
 
 
-
 ### 
