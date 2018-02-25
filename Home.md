@@ -49,33 +49,5 @@ Here you can see the demo app, built with V8, in action.
 ![_images/v08/Running_DemoApp.gif](_images/v08/Running_DemoApp.gif)
 
 
-## Requirements for this workshop
-The most components are Open Source, but a few things 
-are optional and commercial. You can do everything without the commercial 
-elements, but we will cover them as well and I will show you the benefits.
-
-For this, you need a ProTools Trial License for all commercial Vaadin products.
-You can find them here
-
-
-### Software on your Developer machine
-The Operating System could be Linux, Windows or OSX. 
-You need installed and usable
-
- * IDE - IntelliJ, Netbeans, Eclipse, .. I am using IntelliJ  
- * JDK 8 : This could be a Oracle or OpenJDK, with IBM JDK sometimes there are a few problems
- * Docker
- * git
- * git UI (optional)
- * maven
- 
-### Software in the cloud or on a locale machine
-An easy way to ramp up a CI environment, that you can use not only for Vaadin projects
-is on github under 
-the following address [https://github.com/vaadin-developer/vaadin-dev-environment](https://github.com/vaadin-developer/vaadin-dev-environment)
-
-This could be installed on your local machine as well on a dedicated server.
-
-
 
 ### 
