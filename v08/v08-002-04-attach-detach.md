@@ -1,0 +1,1 @@
+# V08 - Core Topics - Attach / Detach
