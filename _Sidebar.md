@@ -6,17 +6,17 @@
 * [Timetable](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/Timeplannings)
 # Vaadin 08
 ## Core Topics
-* [Basic Elements](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-01-basic-elements.md)
-* [Binder](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-02-binder.md)
-* [Navigator](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-03-navigator.md)
-* [Attach/Detach](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-04-attach-detach.md)
-* [UI Access](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-05-ui-access.md)
-* [Errors](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-06-errors.md)
-* [Streamressources](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-07-streamressources.md)
-* [Push](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-08-push.md)
-* [Custom Components](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-09-custom-components.md)
-* [i18n](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-10-i18n.md)
-* [Grid](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-11-grid.md)
+* [Basic Elements](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-01-basic-elements)
+* [Binder](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-02-binder)
+* [Navigator](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-03-navigator)
+* [Attach/Detach](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-04-attach-detach)
+* [UI Access](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-05-ui-access)
+* [Errors](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-06-errors)
+* [Streamressources](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-07-streamressources)
+* [Push](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-08-push)
+* [Custom Components](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-09-custom-components)
+* [i18n](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-10-i18n)
+* [Grid](https://github.com/Java-Workshops/Industrial-Vaadin/wiki/v08-002-11-grid)
 
 ## Demo App
 
