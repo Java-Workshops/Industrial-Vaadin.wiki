@@ -18,7 +18,7 @@ Use the following method to create buttons.
 As first example we will put a button in every 
 defined place inside the Gridlayout.
 
-![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_001.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_001.png)
+![layout/gridlayout/Grid4x4_001.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_001.png)
 
 How to do this?
 First we define a GridLayout with the dimension 4x4.
@@ -59,13 +59,13 @@ Remember, to use more as one place for an element inside the Layout,
 define the start and stop coordinates. 
 
 
-![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_002.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_002.png)
+![layout/gridlayout/Grid4x4_002.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_002.png)
 
-![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_003.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_003.png)
+![layout/gridlayout/Grid4x4_003.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_003.png)
 
-![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_004.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_004.png)
+![layout/gridlayout/Grid4x4_004.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_004.png)
 
-![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_005.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_005.png)
+![layout/gridlayout/Grid4x4_005.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_005.png)
 
 ## TextField
 
