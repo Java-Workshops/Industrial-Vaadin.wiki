@@ -1,9 +1,14 @@
-# V08
-## 002 Core Topics
-### 01 Basic Elements
-#### Layout
+# V08 - Core Topics - Basic Elements
 
-##### GridLayout
+## Label
+
+## Button
+
+## Layout
+
+### Horizontal- / Vertical- Layout
+
+### GridLayout
 The GridLayout will give you the possibility to 
 place elements in a more or less free way on the screen.
 For this divide your screen in rows and cols.
@@ -61,3 +66,6 @@ define the start and stop coordinates.
 ![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_004.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_004.png)
 
 ![_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_005.png](_images/v08/002-core-topics/01-basic-elements/layout/gridlayout/Grid4x4_005.png)
+
+## TextField
+
